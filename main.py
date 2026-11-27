@@ -36,8 +36,8 @@ if not TOKEN:
 CHANNEL_USERNAME = os.environ.get("CHANNEL_USERNAME", "@smartsartaroshxona")
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "8052376816"))
 ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "@norboyevadmen")
-WEB_PANEL_URL = os.environ.get("WEB_PANEL_URL", "https://sartaroshuz.onrender.com")
-BACKEND_URL = os.environ.get("BACKEND_URL", "https://sartaroshuz.onrender.com").rstrip("/")
+WEB_PANEL_URL = os.environ.get("WEB_PANEL_URL", "https://sartaroshuz-02sc.onrender.com/")
+BACKEND_URL = os.environ.get("BACKEND_URL", "https://sartaroshuz-02sc.onrender.com/").rstrip("/")
 APK_GITHUB_URL = os.environ.get(
     "APK_GITHUB_URL",
     "https://github.com/USERNAME/REPO/releases/latest/download/app-release.apk",
